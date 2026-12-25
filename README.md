@@ -43,6 +43,8 @@ Manipolazione del DOM · Gestione degli eventi · Versionamento · Documentazion
 
 - Attivare il tema scuro
 
+- Aggiungere miglioramenti al css
+
 - Sostituire il testo segnaposto con contenuti veri
 
 ---
