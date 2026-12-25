@@ -20,6 +20,34 @@ p {
   font-size: large;
 }
 
+.theme-toggle {
+  display: block;
+  margin: 0 0 0 auto;
+  background-color: #faf6f0;
+  color: rgb(253, 68, 1);
+  padding: 2%;
+  font-size: medium;
+  font-weight: 500;
+  border: 1px solid #ddcbcb;
+  border-radius: 999px;
+  cursor: pointer;
+  /* box-shadow: 3px 3px 0 #8b1e1e; */
+  box-shadow: 0 14px 36px rgba(94, 18, 18, 0);
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.theme-toggle:hover {
+  background-color: #e43905;
+  border: 2px solid rgb(255, 60, 0);
+  color: #faf6f0;
+  transform: translateX(2px);
+  box-shadow: 0 18px 44px rgba(94, 18, 18, 0.196);
+  /* box-shadow: 1px 1px 0 #5e1212; */
+}
+
 .btn-red {
   display: block;
   margin: 0 auto;
